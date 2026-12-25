@@ -1,0 +1,8 @@
+out/
+target/
+build/
+.idea/
+*.iml
+*.class
+result_normals.obj
+result.obj
